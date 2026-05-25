@@ -1,0 +1,14 @@
+Privacy Blur Licensing
+
+This repository contains components under multiple permissive licenses:
+
+- The Privacy Blur package source code is licensed under the MIT License.
+  See LICENSE-MIT.
+
+- The embedded SeetaFace detector model and the compiled rustface detector
+  implementation are licensed under the BSD 2-Clause License. See
+  LICENSE-BSD-2-Clause and NOTICE.md.
+
+The package metadata uses the SPDX expression:
+
+MIT AND BSD-2-Clause

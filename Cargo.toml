@@ -1,0 +1,31 @@
+[package]
+name = "privacy-blur"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.82"
+description = "Flow-Like WASM node that blurs faces in images stored behind FlowPath handles"
+license = "MIT AND BSD-2-Clause"
+authors = ["Felix Schultz (Rheosoph GmbH)"]
+repository = "https://github.com/Rheosoph/node-package-privacy-blur"
+readme = "README.md"
+keywords = ["flow-like", "wasm", "privacy", "image", "face-blur"]
+categories = ["multimedia::images", "wasm"]
+
+[workspace]
+
+[lib]
+crate-type = ["cdylib", "rlib"]
+
+[dependencies]
+flow-like-wasm-sdk = "0.3.6"
+image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
+rustface = { version = "0.1.7", default-features = false }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+
+[profile.release]
+opt-level = "z"
+lto = true
+codegen-units = 1
+strip = true
+panic = "abort"

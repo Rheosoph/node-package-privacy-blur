@@ -1,0 +1,29 @@
+description = "FlowPath image node that detects and blurs faces for privacy-preserving workflows"
+id = "com.flow-like.privacy-blur"
+keywords = [
+    "privacy",
+    "image",
+    "faces",
+    "blur",
+    "flowpath",
+]
+license = "MIT AND BSD-2-Clause"
+manifest_version = 1
+name = "Privacy Blur"
+repository = "https://github.com/Rheosoph/node-package-privacy-blur"
+version = "0.1.0"
+
+[[authors]]
+name = "Felix Schultz (Rheosoph GmbH)"
+
+[[nodes]]
+category = "Image/Privacy"
+description = "Loads an image from a FlowPath, blurs detected face regions, and writes the result to a target FlowPath"
+id = "blur_faces"
+name = "Blur Faces"
+
+# Resource limits for the package sandbox (memory & timeout).
+# Storage permissions are declared in Rust via node.add_permission(NodePermission::*).
+[permissions]
+memory = "intensive"
+timeout = "extended"

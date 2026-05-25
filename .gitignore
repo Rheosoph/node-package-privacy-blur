@@ -1,0 +1,27 @@
+# Rust build output
+/target/
+
+# Generated Flow-Like publish artifact
+/node.wasm
+
+# Local editor and OS files
+.DS_Store
+.idea/
+.vscode/
+*.swp
+*.swo
+
+# Local environment files
+.env
+.env.*
+!.env.example
+
+# Tool caches and logs
+*.log
+.cache/
+
+# Codacy IDE assistant rules are local-only.
+.github/instructions/codacy.instructions.md
+
+# Keep the embedded detector model tracked. It is required by include_bytes!().
+!models/seeta_fd_frontal_v1.0.bin
