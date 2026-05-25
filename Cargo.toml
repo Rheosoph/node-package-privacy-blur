@@ -10,6 +10,7 @@ repository = "https://github.com/Rheosoph/node-package-privacy-blur"
 readme = "README.md"
 keywords = ["flow-like", "wasm", "privacy", "image", "face-blur"]
 categories = ["multimedia::images", "wasm"]
+exclude = ["node.wasm", "target/**", ".github/instructions/**"]
 
 [workspace]
 
