@@ -18,7 +18,7 @@ exclude = ["node.wasm", "target/**", ".github/instructions/**"]
 crate-type = ["cdylib", "rlib"]
 
 [dependencies]
-flow-like-wasm-sdk = "0.3.6"
+flow-like-wasm-sdk = "0.3.7"
 image = { version = "0.25.10", default-features = false, features = ["jpeg", "png"] }
 rustface = { version = "0.1.7", default-features = false }
 serde = { version = "1", features = ["derive"] }
